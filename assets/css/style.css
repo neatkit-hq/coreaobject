@@ -689,7 +689,7 @@ html[lang="zh-Hant"] .card__soon,
 html[lang="th"] .card__soon,
 html[lang="vi"] .card__soon { letter-spacing: 0.04em; text-transform: none; font-size: 0.71rem; }
 
-.is-soon { cursor: default; }
+.is-soon { cursor: pointer; }
 .btn.is-soon { border-style: dashed; }
 .card.is-soon .card__media:hover img { transform: none; }
 .card.is-soon .card__link { color: var(--ink-55); }

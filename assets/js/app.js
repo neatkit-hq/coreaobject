@@ -106,9 +106,8 @@
       } else {
         a.removeAttribute("href");
         a.removeAttribute("target");
-        a.setAttribute("role", "link");
+        a.setAttribute("role", "button");
         a.setAttribute("tabindex", "0");
-        a.setAttribute("aria-disabled", "true");
         a.classList.add("is-soon");
         if (el) el.setAttribute("data-i18n", "ui.soon");
       }
@@ -130,9 +129,8 @@
       } else {
         a.removeAttribute("href");
         a.removeAttribute("target");
-        a.setAttribute("role", "link");
+        a.setAttribute("role", "button");
         a.setAttribute("tabindex", "0");
-        a.setAttribute("aria-disabled", "true");
         a.classList.add("is-soon");
         if (el) el.setAttribute("data-i18n", "ui.soon");
       }
