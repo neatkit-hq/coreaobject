@@ -41,6 +41,11 @@
     document.getElementById('out').textContent = lines.join('\n');
   }
   window.addEventListener('load', function () { setTimeout(run, 1500); });
+  var lang = (new URLSearchParams(location.search).get('lang')) || 'ko';
+  ['d', 'm'].forEach(function (id) {
+    var f = document.getElementById(id);
+    f.src = '../?lang=' + encodeURIComponent(lang) + '&probe=' + id;
+  });
   if (location.hash) {
     ['d', 'm'].forEach(function (id) {
       var f = document.getElementById(id);
