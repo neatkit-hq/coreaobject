@@ -13,8 +13,8 @@
 <body>
 <div id="out">measuring…</div>
 <div class="row">
-  <iframe id="d" src="../?lang=ko&probe=desktop" width="1440" height="900"></iframe>
-  <iframe id="m" src="../?lang=ko&probe=mobile" width="390" height="844"></iframe>
+  <iframe id="d" src="../?lang=ko&amp;probe=desktop" width="1440" height="900"></iframe>
+  <iframe id="m" src="../?lang=ko&amp;probe=mobile" width="390" height="844"></iframe>
 </div>
 <script>
   var lines = [];
@@ -41,6 +41,12 @@
     document.getElementById('out').textContent = lines.join('\n');
   }
   window.addEventListener('load', function () { setTimeout(run, 1500); });
+  if (location.hash) {
+    ['d', 'm'].forEach(function (id) {
+      var f = document.getElementById(id);
+      f.src = f.src.split('#')[0] + location.hash;
+    });
+  }
 </script>
 </body>
 </html>
